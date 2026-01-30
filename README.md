@@ -2,6 +2,8 @@
 
 Um aplicativo moderno de previsão do tempo desenvolvido com React, TypeScript, Vite e Tailwind CSS.
 
+![Aura Weather Screenshot](./public/screenshot.png)
+
 ## ✨ Funcionalidades
 
 - 🌡️ Temperatura atual e sensação térmica
@@ -94,8 +96,4 @@ Este projeto utiliza a [OpenWeatherMap API](https://openweathermap.org/api):
 - A chave API incluída no projeto é uma chave de exemplo. Para uso em produção, obtenha sua própria chave.
 - O arquivo `.env.local` não é versionado (está no .gitignore) para proteger suas credenciais.
 - Dados fornecidos por OpenWeatherMap
-
-## 📄 Licença
-
-Este projeto é de código aberto e está disponível para uso pessoal e comercial.
 
